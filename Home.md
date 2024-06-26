@@ -1,4 +1,4 @@
 ## Welcome to the AlertMNS wiki!
 
 
-- [ x ] première notion ?
+- [x] première notion ?
